@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Doremon",
+    "product": "Blue Gadget Pack",
+    "rating": 5,
+    "date": "2025-10-01",
+    "avatar": "https://th.bing.com/th/id/OIP.EDx_O3638ONkZZ8m03RFmwHaJ4?w=137&h=184&c=7&r=0&o=7&pid=1.7&rm=3",
+    "comment": "Amazing view and super clean space. Highly recommend!"
+  },
+  {
+    "name": "Monkey D. Luffy",
+    "product": "Straw Hat",
+    "rating": 4.5,
+    "date": "2025-09-21",
+    "avatar": "https://th.bing.com/th/id/OIP.pxtgZP-52wL4n90bZIp9SQHaNK?w=115&h=184&c=7&r=0&o=7&pid=1.7&rm=3",
+    "comment": "Great location and fast Wi-Fi for work. Check-in was seamless."
+  },
+  {
+    "name": "Son Goku",
+    "product": "Power Capsule",
+    "rating": 5,
+    "date": "2025-09-12",
+    "avatar": "https://th.bing.com/th/id/OIP.rAUwH5wqYEXPLFhrYbLoewHaHa?w=166&h=180&c=7&r=0&o=7&pid=1.7&rm=3",
+    "comment": "Exactly like the photos. Would buy again!"
+  }
+]
